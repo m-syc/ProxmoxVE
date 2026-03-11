@@ -1,0 +1,47 @@
+{
+  "name": "AxoSyslog (LXC)",
+  "slug": "axosyslog",
+  "categories": [
+    0
+  ],
+  "date_created": "2026-01-18",
+  "type": "ct",
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 3000,
+  "documentation": "https://axoflow.com/docs/axosyslog-core",
+  "website": "https://example.com/",
+  "logo": "https://axoflow.com/docs/axosyslog-core/icons/axoflow-logo.svg",
+  "config_path": "/opt/axosyslog/.env",
+  "description": "Short description of what AppName does and its main features.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/axosyslog.sh",
+      "resources": {
+        "cpu": 2,
+        "ram": 2048,
+        "hdd": 8,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": null,
+    "password": null
+  },
+  "notes": [
+    {
+      "text": "Change the default password after first login!",
+      "type": "warning"
+    }
+  ],
+  "ports": [
+    {
+      "port": 514,
+      "protocol": "udp",
+      "desc": "Port syslog (UDP)"
+    }
+  ]
+}
